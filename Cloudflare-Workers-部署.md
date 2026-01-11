@@ -10,7 +10,7 @@
 
 Cloudflare Workers 默认为用户提供了每账号每天 10w 请求次数额度。可以结合 URL 前缀功能，避免额度被无意义消耗。具体步骤如下：
 
-1. 在设置 - 变量和机密中，添加`URL_PREFIX`，配置为一个特殊前缀。前缀需要以“/”开头，结尾不含“/”。例如`/your-prefix`
+1. 在《部署》章节的步骤二，设置 - 变量和机密中，添加`URL_PREFIX`，配置为一个特殊前缀。前缀需要以“/”开头，结尾不含“/”。例如`/your-prefix`
 
 <img width="264" height="213" alt="2026-01-11_203832" src="https://github.com/user-attachments/assets/5d4fd7a5-500b-4b48-a8e5-c52845bb8782" />
 
