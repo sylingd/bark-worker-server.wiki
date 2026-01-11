@@ -12,13 +12,16 @@
 <img width="468" height="245" alt="2026-01-11_132326" src="https://github.com/user-attachments/assets/f795392a-f8d6-4877-9d85-1edb9ed96f0a" />
 
 4. 确认项目名称。构建配置不需要更改，“环境变量”中可以设置一些配置（具体配置项参考README），点击“开始部署”
+
 <img width="695" height="449" alt="2026-01-11_132543" src="https://github.com/user-attachments/assets/79e43464-0c55-4113-99af-e17131203b12" />
 
 5. 等待创建完成，进入设置中，绑定 KV 存储。变量名称一般为 `BARK_KV`，如果你在**第4步**中设置了 `DB_NAME`，这里需要保持一致
+
 <img width="460" height="369" alt="2026-01-11_115812" src="https://github.com/user-attachments/assets/12e218b1-7d4e-4b66-a082-fbb83c5d8cae" />
 
-6. 在“构建部署”中，找到最新一次部署，点击“重新部署”
-<img width="1044" height="309" alt="2026-01-11_125413" src="https://github.com/user-attachments/assets/a6f31ff7-ea97-44b5-ad74-112c2658a659" />
+6. 在“构建部署”中，新建一次部署
+
+<img width="382" height="174" alt="2026-01-12_001725" src="https://github.com/user-attachments/assets/03c3f032-7519-4022-a675-d6b3fab150a0" />
 
 ## 测试部署
 
