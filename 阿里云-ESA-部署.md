@@ -57,7 +57,7 @@
 
 6. 在下方“路由”中，添加一个路由。名称任填，前缀为你的**子域名**，后缀填写`URL前缀/*`，例如`your-prefix/*`
 
-<img width="489" height="127" alt="2026-01-11_202307" src="https://github.com/user-attachments/assets/f248aa6e-4455-4b01-806d-9eb50b49b1a0" />
+<img width="942" height="179" alt="xx1" src="https://github.com/user-attachments/assets/3b574538-ec9f-40cd-bfc2-dbdd166f0366" />
 
 7. 在[站点管理](https://esa.console.aliyun.com/siteManage/list) - 你的域名 - DNS - 记录，添加一条记录。主机记录与**第五步**中的前缀保持一致。如果你没有服务器，可以将源站填写为 `example.com`
 
