@@ -67,4 +67,4 @@
 
 ## 限制
 
-ESA 限制批量推送一次不能超过 4 个。
+根据[阿里云帮助文档](https://help.aliyun.com/zh/edge-security-acceleration/esa/user-guide/fetch-1)，ESA 限制批量推送一次不能超过 4 个。
