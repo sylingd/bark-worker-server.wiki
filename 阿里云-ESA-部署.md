@@ -43,23 +43,27 @@
 
 <img width="354" height="268" alt="2026-01-11_201624" src="https://github.com/user-attachments/assets/31e2ec2c-aa0d-4165-a79b-e85c88b2a5b7" />
 
-3. 打开函数的域名设置
+3. 添加完环境变量后，可能需要操作重新构建，使环境变量生效。
+
+<img width="682" height="275" alt="2026-01-11_203905" src="https://github.com/user-attachments/assets/87861385-2d12-4b6f-8482-77b36bc77e69" />
+
+4. 打开函数的域名设置
 
 <img width="280" height="107" alt="2026-01-11_202100" src="https://github.com/user-attachments/assets/39b77872-95dd-43ef-af82-de3287fd7b0b" />
 
-4. 如果之前已经绑定域名，删除掉，确保此处为空。
+5. 如果之前已经绑定域名，删除掉，确保此处为空。
 
 <img width="373" height="185" alt="2026-01-11_202243" src="https://github.com/user-attachments/assets/6acc62b7-b545-46c1-b1e0-6a96cbbf6f6c" />
 
-5. 在下方“路由”中，添加一个路由。名称任填，前缀为你的**子域名**，后缀填写`URL前缀/*`，例如`your-prefix/*`
+6. 在下方“路由”中，添加一个路由。名称任填，前缀为你的**子域名**，后缀填写`URL前缀/*`，例如`your-prefix/*`
 
 <img width="489" height="127" alt="2026-01-11_202307" src="https://github.com/user-attachments/assets/f248aa6e-4455-4b01-806d-9eb50b49b1a0" />
 
-6. 在[站点管理](https://esa.console.aliyun.com/siteManage/list) - 你的域名 - DNS - 记录，添加一条记录。主机记录与**第五步**中的前缀保持一致。如果你没有服务器，可以将源站填写为 `example.com`
+7. 在[站点管理](https://esa.console.aliyun.com/siteManage/list) - 你的域名 - DNS - 记录，添加一条记录。主机记录与**第五步**中的前缀保持一致。如果你没有服务器，可以将源站填写为 `example.com`
 
 <img width="383" height="247" alt="2026-01-11_202639" src="https://github.com/user-attachments/assets/45c84406-c15a-4fa7-bed7-8884f69c99b6" />
 
-7. 自行前往 DNS 服务商处添加指向。
+8. 自行前往 DNS 服务商处添加指向。
 
 ## 限制
 
