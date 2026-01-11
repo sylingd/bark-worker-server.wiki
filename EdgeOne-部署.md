@@ -40,5 +40,23 @@
 
 <img width="679" height="347" alt="2026-01-11_130303" src="https://github.com/user-attachments/assets/481ed58e-1fc2-4d8c-bf9d-a68e72762f1e" />
 
+## URL 前缀功能
+
+EdgeOne 默认为用户提供了每月 300w 请求次数额度。可以结合 URL 前缀功能，避免额度被无意义消耗。
+
+具体步骤如下：
+
+1. 在“项目设置”中，找到“环境变量”，点击“新增环境变量”
+
+<img width="441" height="425" alt="2026-01-12_002247" src="https://github.com/user-attachments/assets/559ececc-0b8c-4f0c-9389-7df556fb3a83" />
+
+2. 配置你的前缀。前缀需要以“/”开头，结尾不含“/”。例如/your-prefix
+
+<img width="645" height="166" alt="20260112" src="https://github.com/user-attachments/assets/2cdd6d4b-8bd4-4db3-a702-6e93149416bc" />
+
+3. 在“构建部署”中，新建一次部署
+
+<img width="382" height="174" alt="2026-01-12_001725" src="https://github.com/user-attachments/assets/03c3f032-7519-4022-a675-d6b3fab150a0" />
+
 ## 限制
 * EdgeOne 平台限制批量推送一次不能超过64个。
