@@ -12,7 +12,7 @@
 
 4. 其他配置保持不变。在“环境变量”中添加`DB_NAME`，内容为第二步中你创建的命名空间名称。其他环境变量可以按需添加。
 
-<img width="1822" height="849" alt="2026-01-11_000508" src="https://github.com/user-attachments/assets/e6d251b0-96af-48c6-80d7-aca2e9dc0a3a" />
+<img width="887" height="438" alt="2026-01-11_202950" src="https://github.com/user-attachments/assets/06b46756-96b8-438a-b784-235d98028093" />
 
 5. 完成部署
 
