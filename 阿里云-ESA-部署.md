@@ -45,7 +45,7 @@
 
 3. 添加完环境变量后，可能需要操作重新构建，使环境变量生效。
 
-<img width="682" height="275" alt="2026-01-11_203905" src="https://github.com/user-attachments/assets/87861385-2d12-4b6f-8482-77b36bc77e69" />
+<img width="374" height="353" alt="2026-01-12_001540" src="https://github.com/user-attachments/assets/a57fac65-60e5-4826-8489-a50e57baffda" />
 
 4. 打开函数的域名设置
 
