@@ -24,8 +24,7 @@ Cloudflare Workers 默认为用户提供了每账号每天 10w 请求次数额�
 
 4. 在 DNS - 记录中，为刚才设置的域名添加一条记录，可以指向自己的服务器。没有服务器可以随意填写，例如`example.com`。**注意“代理状态”必须是“已代理”**
 
-<img width="750" height="77" alt="2026-01-11_204622" src="https://github.com/user-attachments/assets/c03cfe09-d60b-425f-809d-5fa4e94e5980" />
-
+<img width="916" height="104" alt="20260112" src="https://github.com/user-attachments/assets/1d1d96f0-b77f-4d20-a5b2-3c7f42c56155" />
 
 ## 限制
 
