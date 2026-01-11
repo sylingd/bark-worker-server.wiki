@@ -50,7 +50,7 @@ EdgeOne 默认为用户提供了每月 300w 请求次数额度。可以结合 UR
 
 <img width="441" height="425" alt="2026-01-12_002247" src="https://github.com/user-attachments/assets/559ececc-0b8c-4f0c-9389-7df556fb3a83" />
 
-2. 配置你的前缀。前缀需要以“/”开头，结尾不含“/”。例如/your-prefix
+2. 配置你的前缀。前缀需要以“/”开头，结尾不含“/”。例如`/your-prefix`
 
 <img width="645" height="166" alt="20260112" src="https://github.com/user-attachments/assets/2cdd6d4b-8bd4-4db3-a702-6e93149416bc" />
 
