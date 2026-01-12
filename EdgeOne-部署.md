@@ -24,14 +24,14 @@
 2. 到 [KV 控制台](https://console.cloud.tencent.com/edgeone/pages?tab=kv) 创建一个命名空间，名称随意。
 <img width="397" height="232" alt="2026-01-11_115751" src="https://github.com/user-attachments/assets/8586c1c3-f1a0-49c2-a9b6-ba61755a0d41" />
 
-3. 创建项目 - [导入Git仓库](https://console.cloud.tencent.com/edgeone/pages/create/git)，选择你在第一步中 fork 的仓库
+3. 创建项目 - [导入Git仓库](https://console.cloud.tencent.com/edgeone/pages/create/git)，选择你在**第一步**中 fork 的仓库
 <img width="468" height="245" alt="2026-01-11_132326" src="https://github.com/user-attachments/assets/f795392a-f8d6-4877-9d85-1edb9ed96f0a" />
 
 4. 确认项目名称。构建配置不需要更改，“环境变量”中可以设置一些配置（具体配置项参考README），点击“开始部署”
 
 <img width="695" height="449" alt="2026-01-11_132543" src="https://github.com/user-attachments/assets/79e43464-0c55-4113-99af-e17131203b12" />
 
-5. 等待创建完成，进入设置中，绑定 KV 存储。变量名称一般为 `BARK_KV`，如果你在**第4步**中设置了 `DB_NAME`，这里需要保持一致
+5. 等待创建完成，进入设置中，绑定 KV 存储。变量名称一般为 `BARK_KV`，如果你在**第四步**中设置了 `DB_NAME`，这里需要保持一致
 
 <img width="460" height="369" alt="2026-01-11_115812" src="https://github.com/user-attachments/assets/12e218b1-7d4e-4b66-a082-fbb83c5d8cae" />
 
