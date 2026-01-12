@@ -67,6 +67,8 @@
 
 8. 自行前往 DNS 服务商处添加指向。
 
+**注意** 在 App 中添加服务器时，末尾不要加“/”。例如 `https://bark.example.com/your-prefix`
+
 ## 限制
 
 根据[阿里云帮助文档](https://help.aliyun.com/zh/edge-security-acceleration/esa/user-guide/fetch-1)，ESA 限制批量推送一次不能超过 4 个。
