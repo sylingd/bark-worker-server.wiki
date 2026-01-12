@@ -1,6 +1,19 @@
-# 暂不可用
+## 使用规则引擎，设置回源
 
-# 经测试，EdgeOne 边缘函数无法连接 Apple Push 服务器。
+截至目前为止，EdgeOne 边缘节点目前无法直接连接 APNs 服务，需结合规则引擎配置回源。方式如下：
+
+1. 决定一个子域名。你可以在域名管理中添加一个新的，也可以直接复用已有的子域名。
+2. 打开站点加速 - 规则引擎，新建一个规则（如果是复用已有的子域名，可以在原有规则基础上修改）
+  2.1. 设定一个前缀（可随意设置），并按照如图格式，填写至“URL path 正则匹配”和“回源 URL 重写”中。例如前缀是`apns-example-prefix`，则分别填写`^/apns-example-prefix/`和`/apns-example-prefix`
+  2.2. “修改源站”和“Host Header”重写均填写`api.push.apple.com`
+  2.3. 必须开启 HTTP/2 回源
+
+<img width="613" height="725" alt="2026-01-12_160518" src="https://github.com/user-attachments/assets/c19f54a3-fe46-467d-bc39-1dc48d522f84" />
+
+3. 按情况添加环境变量，设置`APNS_URL`为`你的子域名/前缀`，不带 HTTPS，末尾不加“/”。例如`your-domain.example.com/apns-example-prefix`
+  3.1. 如果是新部署：在《部署》的**第四步**中，添加`APNS_URL`。
+  3.2. 如果是已有部署：参考下方《URL 前缀功能》，设置`APNS_URL`，并重新部署。
+
 
 ## 部署
 1. [fork 本仓库](https://github.com/sylingd/bark-worker-server/fork) 到你的 GitHub 账号下
