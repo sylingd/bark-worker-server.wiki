@@ -28,6 +28,8 @@ Cloudflare Workers 默认为用户提供了每天 10w 请求次数额度。可�
 
 <img width="916" height="104" alt="20260112" src="https://github.com/user-attachments/assets/1d1d96f0-b77f-4d20-a5b2-3c7f42c56155" />
 
+**注意** 在 App 中添加服务器时，末尾不要加“/”。例如 `https://bark.example.com/your-prefix`
+
 ## 限制
 
 Cloudflare Workers 平台限制批量推送一次不能超过 50 个。
