@@ -74,5 +74,7 @@ EdgeOne 默认为用户提供了每月 300w 请求次数额度。可以结合 UR
 
 <img width="382" height="174" alt="2026-01-12_001725" src="https://github.com/user-attachments/assets/03c3f032-7519-4022-a675-d6b3fab150a0" />
 
+**注意** 在 App 中添加服务器时，末尾不要加“/”。例如 `https://bark.example.com/your-prefix`
+
 ## 限制
 * EdgeOne 平台限制批量推送一次不能超过64个。
