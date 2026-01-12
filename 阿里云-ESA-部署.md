@@ -6,11 +6,11 @@
 
 <img width="336" height="253" alt="2026-01-11_125814" src="https://github.com/user-attachments/assets/261a4241-7293-4066-af51-6089ca7b3840" />
 
-3. [创建 Pages](https://esa.console.aliyun.com/edge/pages/creation) 项目，选择你在第一步中 fork 的仓库，点击下一步。
+3. [创建 Pages](https://esa.console.aliyun.com/edge/pages/creation) 项目，选择你在**第一步**中 fork 的仓库，点击下一步。
 
 <img width="628" height="281" alt="2026-01-11_125921" src="https://github.com/user-attachments/assets/61068f0a-efd8-47a5-a4ce-ce54e382f8a9" />
 
-4. 其他配置保持不变。在“环境变量”中添加`DB_NAME`，内容为第二步中你创建的命名空间名称。其他环境变量可以按需添加。
+4. 其他配置保持不变。在“环境变量”中添加`DB_NAME`，内容为**第二步**中你创建的命名空间名称。其他环境变量可以按需添加。
 
 <img width="620" height="306" alt="2026-01-11_202950" src="https://github.com/user-attachments/assets/06b46756-96b8-438a-b784-235d98028093" />
 
@@ -41,7 +41,7 @@
 
 1. 在[站点管理](https://esa.console.aliyun.com/siteManage/list)中，添加你的域名。
 
-2. 在部署**步骤四**，或在 基本信息 - 构建信息中，修改环境变量，加入 `URL_PREFIX`，配置为一个特殊前缀。前缀需要以“/”开头，结尾不含“/”。例如`/your-prefix`
+2. 在《部署》的**步骤四**，或在基本信息 - 构建信息中，修改环境变量，加入 `URL_PREFIX`，配置为一个特殊前缀。前缀需要以“/”开头，结尾不含“/”。例如`/your-prefix`
 
 <img width="354" height="268" alt="2026-01-11_201624" src="https://github.com/user-attachments/assets/31e2ec2c-aa0d-4165-a79b-e85c88b2a5b7" />
 
