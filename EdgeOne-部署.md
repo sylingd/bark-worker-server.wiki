@@ -10,7 +10,10 @@
 
 <img width="613" height="725" alt="2026-01-12_160518" src="https://github.com/user-attachments/assets/c19f54a3-fe46-467d-bc39-1dc48d522f84" />
 
-3. 按情况添加环境变量，设置`APNS_URL`为`你的子域名/前缀`，不带 HTTPS，末尾不加“/”。例如`your-domain.example.com/apns-example-prefix`
+3. 访问`https://你的子域名/前缀/`，例如`https://your-domain.example.com/apns-example-prefix/`，如果提示 “MethodNotAllowed” 说明配置完成。
+    1. 如果提示 550 错误，请确认开启了 HTTP/2 回源
+    2. 如果提示 404 错误，请确认访问的 URL 没有填写错误且结尾有“/”
+4. 按情况添加环境变量，设置`APNS_URL`为`你的子域名/前缀`，不带 HTTPS，末尾不加“/”。例如`your-domain.example.com/apns-example-prefix`
     1. 如果是新部署：在《部署》的**第四步**中，添加`APNS_URL`。
     2. 如果是已有部署：参考下方《URL 前缀功能》，设置`APNS_URL`，并重新部署。
 
