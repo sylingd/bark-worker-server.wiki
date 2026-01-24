@@ -2,7 +2,7 @@
 
 EdgeOne 边缘节点目前无法直接连接 APNs 服务，官方预计在 2026 年上半年解决该问题。在此之前，必须通过 Node Functions 反代：
 * 每次推送均会增加至少一次 Edge Functions 和一次 Node Functions 调用量。
-* 必须在部署的**第四步**配置`URL_PREFIX`
+* 必须在部署的**第四步**配置`URL_PREFIX`且不能为`/`
 * 推荐在部署的**第四步**中配置`PROXY_TOKEN`（内容可以为任意随机字符串）。如不配置，每次部署均会自动生成
 
 ## 部署
