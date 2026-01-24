@@ -1,24 +1,8 @@
-## 使用规则引擎，设置回源
+## 注意
 
-EdgeOne 边缘节点目前无法直接连接 APNs 服务，官方预计在 2026 年上半年解决该问题。
-
-截至目前，需自行准备 APNs 服务的反代，或结合规则引擎配置回源，方式如下：
-
-1. 准备一个域名。你可以在域名管理中添加一个新的子域名，也可以复用已有的子域名。
-2. 打开站点加速 - 规则引擎，新建一个规则（如果是复用已有的子域名，可以在原有规则基础上修改）
-    1. 设定一个前缀（可随意设置），并按照如图格式，填写至“URL path 正则匹配”和“回源 URL 重写”中。例如前缀是`apns-example-prefix`，则分别填写`^/apns-example-prefix/`和`/apns-example-prefix`
-    2. “修改源站”和“Host Header”重写均填写`api.push.apple.com`
-    3. 必须开启 HTTP/2 回源
-
-<img width="613" height="725" alt="2026-01-12_160518" src="https://github.com/user-attachments/assets/c19f54a3-fe46-467d-bc39-1dc48d522f84" />
-
-3. 访问`https://你的子域名/前缀/`，例如`https://your-domain.example.com/apns-example-prefix/`，如果提示 “MethodNotAllowed” 说明配置完成。
-    1. 如果提示 550 错误，请确认开启了 HTTP/2 回源
-    2. 如果提示 404 错误，请确认访问的 URL 没有填写错误且结尾有“/”
-4. 按情况添加环境变量，设置`APNS_URL`为`你的子域名/前缀`，不带 HTTPS，末尾不加“/”。例如`your-domain.example.com/apns-example-prefix`
-    1. 如果是新部署：在《部署》的**第四步**中，添加`APNS_URL`。
-    2. 如果是已有部署：参考下方《URL 前缀功能》，设置`APNS_URL`，并重新部署。
-
+EdgeOne 边缘节点目前无法直接连接 APNs 服务，官方预计在 2026 年上半年解决该问题。在此之前，必须通过 Node Functions 反代：
+* 每次推送均会增加至少一次 Edge Functions 和一次 Node Functions 调用量。
+* 必须在后续部署中的**第四步**配置`URL_PREFIX`
 
 ## 部署
 1. [fork 本仓库](https://github.com/sylingd/bark-worker-server/fork) 到你的 GitHub 账号下
